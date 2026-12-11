@@ -108,6 +108,7 @@ This tool converts all data of each stream types (Color, Depth, Infrared) that c
 * [roschaos](https://github.com/fkromer/roschaos) - functionality for process reliability/fault recovery testing in ROS ![hypothesis-ros](https://img.shields.io/github/stars/fkromer/roschaos.svg?style=flat&label=Star&maxAge=86400)
 * [code_coverage](https://github.com/mikeferguson/code_coverage) - ROS package to run coverage testing. [Introduction.](http://www.robotandchisel.com/2020/04/07/code-coverage-for-ros/) ![code_coverage](https://img.shields.io/github/stars/mikeferguson/code_coverage.svg?style=flat&label=Star&maxAge=86400)
 * [Ros-Test-Example](https://github.com/steup/Ros-Test-Example) - a ROS Workspace containing an example car simulation to show GTest and Rostest. ![Ros-Test-Example](https://img.shields.io/github/stars/steup/Ros-Test-Example.svg?style=flat&label=Star&maxAge=86400)
+* [worldflux/safety-gate-action](https://github.com/worldflux/safety-gate-action) - GitHub Action wrapping worldflux-cli for offline ROS 2 .mcap safety regression diffs, EU 2023/1230 modification gates, and SARIF 2.1.0 CI checks ![worldflux/safety-gate-action](https://img.shields.io/github/stars/worldflux/safety-gate-action.svg?style=flat&label=Star&maxAge=86400)
 
 ## Simulation
 
