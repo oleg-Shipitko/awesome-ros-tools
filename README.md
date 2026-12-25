@@ -152,7 +152,7 @@ This tool converts all data of each stream types (Color, Depth, Infrared) that c
 ## Security 
 * [ROSPenTo](https://github.com/jr-robotics/ROSPenTo) - ROS penetration testing tool which can send XML remote procedure calls (XMLRPC) to the ROS-Master and to ROS-Nodes. ![ROSPenTo](https://img.shields.io/github/stars/jr-robotics/ROSPenTo.svg?style=flat&label=Star&maxAge=86400)
 * [alurity]([https://github.com/jr-robotics/ROSPenTo](https://aliasrobotics.com/alurity.php)) - a modular and composable toolbox for robot security. Featuring dozens of different robot cyber security tools, it simplifies and speeds up the cyber security research in robotics.
-
+* [qnsai-constraint-bench](https://github.com/ofraMesseJ/qnsai-constraint-bench) - zero-dependency MIT Rust neuro-symbolic safety envelope verifier (288.9 ns/op) and QUBO optimizer with C-ABI FFI (`cdylib`) and a ROS 2 Twist safety guard example. ![qnsai-constraint-bench](https://img.shields.io/github/stars/ofraMesseJ/qnsai-constraint-bench.svg?style=flat&label=Star&maxAge=86400)
 
 ## Other
 
