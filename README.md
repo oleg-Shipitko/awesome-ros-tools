@@ -115,6 +115,7 @@ This tool converts all data of each stream types (Color, Depth, Infrared) that c
 
 ## Simulation
 
+* [BotsTest AI Lab](https://ai.botstest.com/) - zero-install browser robotics simulation workbench powered by MuJoCo 4.2.0 WASM and Rapier3D with 74 official Menagerie models, URDF/MJCF/SDF inspection, classical control labs, and 3-tier physics-verified tasks.
 * [CARLA](https://carla.org/) - an open-source simulator for autonomous driving research. [github](https://github.com/carla-simulator/carla) ![carla](https://img.shields.io/github/stars/carla-simulator/carla.svg?style=flat&label=Star&maxAge=86400)
 * [World Construction Tool](https://gitlab.com/LIRS_Projects/LIRS-WCT) - automatic tool for gazebo world construction: from a grayscale image to a 3d solid model.
 * [Dataset of Gazebo Worlds Models and Maps](https://github.com/mlherd/Dataset-of-Gazebo-Worlds-Models-and-Maps) - a set of Gazebo worlds models and maps. ![Dataset of Gazebo Worlds Models and Maps](https://img.shields.io/github/stars/mlherd/Dataset-of-Gazebo-Worlds-Models-and-Maps.svg?style=flat&label=Star&maxAge=86400)
